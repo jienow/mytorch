@@ -1,5 +1,10 @@
 cmake_minimum_required(VERSION 3.17)
 
+# 设置CUDA路径
+set(CMAKE_CUDA_COMPILER /usr/local/cuda-13.0/bin/nvcc)
+set(CUDA_TOOLKIT_ROOT_DIR /usr/local/cuda-13.0)
+set(CMAKE_CUDA_TOOLKIT_INCLUDE_DIRECTORIES /usr/local/cuda-13.0/include)
+
 project(mytorch-cuda-backend LANGUAGES CXX CUDA)
 
 set(CMAKE_CUDA_STANDARD 17)
